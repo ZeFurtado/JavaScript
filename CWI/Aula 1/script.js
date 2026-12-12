@@ -23,8 +23,6 @@ function LerArquivo() {
     try{
         const texto = fs.readFileSync(`/home/lukhas_daniel/repo/token.txt`, 'utf8');
         console.log(`Leitura bem sucedida`);
-        console.log(`${texto}`);
-        console.log(`Tipo texto: ${typeof(texto)}`);
         return texto;
     }catch(e){
         console.log(`Erro ao abrir arquivo`);
@@ -33,8 +31,24 @@ function LerArquivo() {
     
 }
 
-const leitura = LerArquivo();
-console.log(`Leitura ${leitura}`);
+const texto = LerArquivo();
+const linkGit = "https://github.com/ZeFurtado/JavaScript.git"
+
+//Continuar com Split para montar o link
+
+console.log(texto);
+
+const maiusculo = texto.toUpperCase();
+const minusculo = texto.toLowerCase();
+
+console.log(`${maiusculo}`);
+console.log(`${minusculo}`);
+
+
+
+
+
+
 
 
 
