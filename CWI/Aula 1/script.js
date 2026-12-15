@@ -18,6 +18,7 @@ console.log(typeof(idade));
 
 
 const fs = require('node:fs');
+const { text } = require('node:stream/consumers');
 
 function LerArquivo() {
     try{
@@ -32,7 +33,8 @@ function LerArquivo() {
 }
 
 const texto = LerArquivo();
-const linkGit = "https://github.com/ZeFurtado/JavaScript.git"
+const textoSpace = texto.split(" ");
+const linkGit = `https://@github.com/ZeFurtado/JavaScript.git`;
 
 //Continuar com Split para montar o link
 
@@ -43,6 +45,8 @@ const minusculo = texto.toLowerCase();
 
 console.log(`${maiusculo}`);
 console.log(`${minusculo}`);
+
+console.log(texto.length);
 
 
 
