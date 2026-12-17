@@ -84,5 +84,23 @@ function ContarLetras(palavras){
     }
 }
 
+//Array bidimensional
+console.log(`Array Bidimensional`);
+const arrayBi = [[1,2,3], 
+                 [4,5,6],
+                 [7,8,9]]
+
+for(let row of arrayBi){
+    console.log(row);
+}
+
+console.log(`Exibindo um por um`);
+for(let row of arrayBi){
+    for(let num of row){
+        console.log(`${num}`);
+    }
+}
+
+
 
 
