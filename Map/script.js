@@ -189,11 +189,16 @@ const second = new Map([
 // Mescla dois maps. A última chave a se repetir vence.
 // O operador spread essenciamente converte um Map para um Array
 const merged = new Map([...first, ...second]);
+const merged2 = new Map([...first, ...second, [2, "Zwei"]]);
 
 console.log(merged.get(1)); // uno
 console.log(merged.get(2)); // dos
 console.log(merged.get(3)); // three
 
+
+console.log(merged2.get(1))//uno
+console.log(merged2.get(2))//Zwei
+console.log(merged2.get(3))//three
 //Relação com Arrays
 const kvArray2 = [
     ["key1", "value1"],
