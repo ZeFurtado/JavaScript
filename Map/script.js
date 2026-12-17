@@ -166,4 +166,38 @@ console.log([...myMap4]);
 console.log(Array.from(myMap4.keys())); // ["key1", "key2"]
 console.log(Array.from(myMap4.values())); // ["value1", "value2"]
 
+//Clonando e mesclando Maps
+console.log(`Clonando e mesclando Maps`);
+const original = new Map([[1, "um"]]);
 
+const clone = new Map(original);
+
+console.log(clone.get(1)); //um
+console.log(original === clone); // false (Útil para comparações superficiais)
+
+const first = new Map([
+    [1, "one"],
+    [2, "two"],
+    [3, "three"],
+]);
+
+const second = new Map([
+    [1, "uno"],
+    [2, "dos"],
+])
+
+// Mescla dois maps. A última chave a se repetir vence.
+// O operador spread essenciamente converte um Map para um Array
+const merged = new Map([...first, ...second]);
+
+console.log(merged.get(1)); // uno
+console.log(merged.get(2)); // dos
+console.log(merged.get(3)); // three
+
+//Relação com Arrays
+const kvArray2 = [
+    ["key1", "value1"],
+    ["key2", "value2"]
+]
+
+const myMap5 = new Map(kvArray2);
