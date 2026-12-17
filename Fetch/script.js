@@ -7,20 +7,17 @@ async function BuscarUsers () {
             "https://jsonplaceholder.typicode.com/users"
         )
 
-        
-        if((await resposta).ok) console.log(`consulta bem sucedida`);
+        if((await resposta).ok) console.log(`consulta bem sucedida`)
 
-        const users = (await resposta).json;
-        
-        return users;
+        const users = (await resposta).json
+
+        console.log(typeof(users))
 
     }catch(error){
         console.log(`Erro: ${error}`);
     }
 }
 
-const users = BuscarUsers();
+console.log(`Tipo: `+ typeof(BuscarUsers()));
 
-console.log(typeof(users));
 
-users.catch
