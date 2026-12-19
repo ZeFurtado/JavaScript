@@ -1,0 +1,9 @@
+Programa que escreve 'Olá mundo'
+[]Saída de dados
+[]Entrada de dados
+    -Terminal
+    -Ler arquivo
+[]Variáveis
+ -var/let/const
+
+ 2. LEr dois números e apresentar a soma
